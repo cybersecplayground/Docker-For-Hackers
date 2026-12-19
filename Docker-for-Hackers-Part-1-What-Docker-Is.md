@@ -1,4 +1,5 @@
 # 🐳 Part 1 — What Docker Is and Why Hackers Should Use It
+<img width="1400" height="600" alt="Docker-for-Hackers-Part1-cybersecplayground com" src="https://github.com/user-attachments/assets/3d8f123c-9499-4747-85b7-ab4e2c388438" />
 
 **Hook:** Stop reinstalling Kali every time you break something — Docker lets you spin up a fresh hacking environment in seconds, on Windows or Linux.
 
@@ -33,7 +34,9 @@ Quick comparison:
 
 ## ⚠️ Watch out
 
-Containers are **not** a security boundary like VMs. They share your host kernel. A container escape can compromise your host. Known vulnerabilities like **Dirty COW (CVE-2016-5195)** and the **runc escape (CVE-2019-5736)** exploited exactly this shared-kernel design. Never run untrusted images on a machine you care about. Use containers for *convenience*, not for *isolation from malware*.
+Containers are **not** a security boundary like VMs. They share your host kernel. A container escape can compromise your host. Known vulnerabilities like **Dirty COW (CVE-2016-5195)** and the **runc escape (CVE-2019-5736)** exploited exactly this shared-kernel design.
+
+Never run untrusted images on a machine you care about. Use containers for *convenience*, not for *isolation from malware*.
 
 ## 🧠 Quick quiz
 
@@ -43,3 +46,14 @@ Containers are **not** a security boundary like VMs. They share your host kernel
 ## ⏭️ Next up
 
 **Part 2 — Installing Docker on Windows, step by step (including the WSL 2 setup that everyone trips on).**
+
+---
+
+*Safety note: only run containers and tools against systems you own or have explicit permission to test.*
+
+---
+
+🔥 **This is part of the "Docker from Scratch for Hackers" series — brought to you by CybersecPlayground.**
+
+Follow the channel so you don't miss Part 2, and share this with a friend who's still scared of containers. 
+#Docker #Cybersecurity #Pentesting #KaliLinux #InfoSec #Hacking #DockerForHackers #CybersecPlayground #LearnSecurity #EthicalHacking
