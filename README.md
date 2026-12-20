@@ -82,7 +82,7 @@ All techniques in this course are for **educational purposes** and for use on sy
 
 ## 🤝 Contributing
 
-Found a typo or want to improve a part? Open an issue or a PR. Keep the Telegram-friendly formatting (short paragraphs, bold headers, code blocks with one-line explanations).
+Found a typo or want to improve a part? Open an issue or a PR.
 
 ---
 
