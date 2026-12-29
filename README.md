@@ -29,7 +29,7 @@ By the end, you'll be able to:
 | Part | Title | Link |
 |------|-------|------|
 | 1 | Docker For Hackers — What Docker Is and Why Hackers Should Use It — Part 1 | [Read](https://github.com/cybersecplayground/Docker-For-Hackers/blob/main/Docker-for-Hackers-Part-1-What-Docker-Is.md) |
-| 2 | Installing Docker on Windows — Part 2 | _Coming soon_ |
+| 2 | Installing Docker on Windows — Part 2 | [Read](https://github.com/cybersecplayground/Docker-For-Hackers/blob/main/Docker-for-Hackers-Part-2-Installing-Docker-on-Windows.md) |
 | 3 | Installing Docker on Kali Linux — Part 3 | _Coming soon_ |
 | 4 | Pulling the Kali Image and Creating Your First Container — Part 4 | _Coming soon_ |
 | 5 | Running One-Off Tasks in a Container — Part 5 | _Coming soon_ |
